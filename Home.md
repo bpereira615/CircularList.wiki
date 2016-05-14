@@ -14,3 +14,17 @@ You job is to implement the class CList<E> which implements the interface List<E
 You've been sabotaged! You are a contestant on Cutthroat Kitchen, and you have to cook while only spending a fixed amount of time at each station. We will use your circular queue to simulate this diabolical challenge.
 
 To do this, you will need to be able to create multiple stations, each of which may have multiple dishes in process. For example, you might have a stove, an oven, and a grill, and each may have 3 items heating. Each item has to cook for a specific amount of time; if it's removed too early it's not fully cooked and the judges will penalize you; too long and it burns - that is even worse! But, you only get a certain amount of time to tend each station, so you can't watch everything!
+
+
+
+
+
+
+
+
+
+
+
+
+
+d
