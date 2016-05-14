@@ -1,3 +1,5 @@
+
+***
 ### Purpose
 The goals of this assignment are to deepen your understanding of linked lists by implementing a variation of a doubly linked list, and to applying the List ADT to an application problem.
 
@@ -21,6 +23,8 @@ To do this, you will need to be able to create multiple stations, each of which 
 
 
 
+
+***
 
 
 
